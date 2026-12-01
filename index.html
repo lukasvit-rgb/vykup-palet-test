@@ -1,0 +1,111 @@
+<!doctype html>
+<html lang="cs">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Výkup palet | Palety Vít · Co řekneme, platí.</title>
+<meta name="description" content="Vykoupíme použité i poškozené dřevěné palety. Máte jich pár, nebo jste firma? Vyberte si cestu.">
+<link rel="icon" href="img/palety_logo_black.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..900&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css?v=32">
+</head>
+<body>
+<div class="test">TESTOVACÍ VERZE</div>
+
+<header id="hdr">
+  <div class="wrap nav">
+    <a href="index.html"><img class="logo-l" src="img/palety_logo_white.svg" alt="Palety Vít"><img class="logo-d" src="img/palety_logo_black.svg" alt="Palety Vít"></a>
+    <nav>
+      <a class="t" href="soukromnik.html">Mám pár palet</a>
+      <a class="t" href="firma.html">Jsme firma</a>
+      <a class="t" href="#paleta">Paleta</a>
+      <a class="btn btn-signal" href="tel:+420730154501">730 154 501</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+<section class="hero home">
+  <div class="bg"><img id="heroimg" src="img/LV-20.jpg" alt="Třídění palet v areálu Palety Vít"></div>
+  <div class="wrap">
+    <div class="eyebrow">Výkup palet · Lomnička u Tišnova</div>
+    <h1 class="d"><span class="ln"><span>Vykoupíme</span></span><span class="ln"><span>vaše palety.</span></span><span class="ln"><span>I ty rozbité.</span></span></h1>
+    <div class="pick-q">Kolik jich máte?</div>
+    <div class="pick">
+      <a href="soukromnik.html">
+        <span class="tag">Soukromník</span>
+        <b>Mám pár palet</b>
+        <p>Zjistíte, kolik za ně dostanete, a přivezete je k nám. Peníze hotově.</p>
+        <span class="go">Zjistit, kolik dostanu <span>→</span></span>
+      </a>
+      <a href="firma.html">
+        <span class="tag">Firma</span>
+        <b>Máme jich stovky</b>
+        <p>Přijedeme si pro ně. Nabídka týž den, třídicí protokol a faktura.</p>
+        <span class="go">Chci nabídku pro firmu <span>→</span></span>
+      </a>
+    </div>
+  </div>
+</section>
+
+<div class="marquee" aria-hidden="true"><div class="track">
+  <span>Vykoupíme<i>●</i></span><span>Roztřídíme<i>●</i></span><span>Opravíme<i>●</i></span><span>Vrátíme do oběhu<i>●</i></span>
+  <span>Vykoupíme<i>●</i></span><span>Roztřídíme<i>●</i></span><span>Opravíme<i>●</i></span><span>Vrátíme do oběhu<i>●</i></span>
+</div></div>
+
+<section class="pad statement">
+  <div class="wrap">
+    <div class="eyebrow">Co řekneme, platí</div>
+    <p id="stmt">Ať máte pět palet za garáží, nebo pět set na dvoře, víte předem, na čem jste. Na čem se domluvíme, to platí. Vykoupíme je, roztřídíme, opravíme a vrátíme do oběhu.</p>
+  </div>
+</section>
+
+<section class="scrub" id="paleta">
+  <div class="stick">
+    <div class="head"><div class="eyebrow" style="justify-content:center">Anatomie EUR palety</div><h2 class="d">Každý kus má cenu</h2><p class="sub">Scrollujte a paleta se rozloží.</p></div>
+    <canvas id="cv3d"></canvas>
+    <div class="lbl"><i></i><div><b>78 hřebíků</b><span>Přesný obrazec podle EPAL: 51 shora, 27 zespodu.</span></div></div>
+    <div class="lbl"><i></i><div><b>5 horních prken</b><span>Prasklé prkno vyměníme.</span></div></div>
+    <div class="lbl"><i></i><div><b>3 příčná prkna</b><span>Drží celou konstrukci.</span></div></div>
+    <div class="lbl"><i></i><div><b>9 špalíků</b><span>Lisované štěpky. Ovál EPAL na rohových, razítko a svorka na středním.</span></div></div>
+    <div class="lbl"><i></i><div><b>3 spodní prkna</b><span>Co nejde opravit, rozebereme na materiál.</span></div></div>
+    <div class="legend">78 hřebíků · 5 horních prken · 3 příčná prkna · 9 špalíků · 3 spodní prkna. Co jde, opravíme. Zbytek rozebereme na materiál.</div>
+    <div class="bar"><i id="bar"></i></div>
+  </div>
+</section>
+
+<section class="pad" style="padding-top:60px">
+  <div class="wrap">
+    <div class="nums rv">
+      <div class="num"><b data-n="300000">0</b><span>palet ročně</span></div>
+      <div class="num"><b data-n="30000">0</b><span>palet skladem</span></div>
+      <div class="num"><b>5 dní</b><span>nejdéle na třídění</span></div>
+      <div class="num"><b>2019</b><span>na trhu od roku</span></div>
+    </div>
+  </div>
+</section>
+
+<section class="pad eco">
+  <div class="bg"><img data-par=".18" src="img/LV-30.jpg" alt="Oprava palety" loading="lazy"></div>
+  <div class="wrap rv">
+    <div class="eyebrow">Recyklace bez frází</div>
+    <h2 class="d">Palety nekončí v kamnech</h2>
+    <p>Co jde opravit, opravíme a vrátíme do oběhu. Zbytek rozebereme na pásové pile a použijeme na opravy dalších palet. Do reportu udržitelnosti to můžete napsat s čistým svědomím.</p>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="d big">Co řekneme,<br><span>platí.</span></div>
+    <div class="row"><img src="img/palety_logo_white.svg" alt="Palety Vít"><span>Palety Vít s.r.o. · Lomnička 187, 666 01 Tišnov · IČ 17811422<br><small style="opacity:.6">Textury 3D palety podle foto: Oliver Eltinger, Wikimedia Commons, CC BY-SA 4.0</small></span><a href="tel:+420730154501">+420 730 154 501</a></div>
+  </div>
+</footer>
+
+<script src="js/site.js?v=20"></script>
+<script type="module" src="js/pallet3d.js?v=15"></script>
+</body>
+</html>

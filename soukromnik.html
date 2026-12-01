@@ -1,0 +1,124 @@
+<!doctype html>
+<html lang="cs">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Výkup palet pro soukromníky | Palety Vít</title>
+<meta name="description" content="Máte pár palet? Naklikejte, jaké a kolik, a hned vidíte, kolik za ně dostanete. Přivezte je do Lomničky u Tišnova, Po–Pá 7–15, peníze hotově.">
+<link rel="icon" href="img/palety_logo_black.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..900&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css?v=40">
+</head>
+<body class="sub">
+<div class="test">TESTOVACÍ VERZE</div>
+
+<header id="hdr">
+  <div class="wrap nav">
+    <a href="index.html"><img class="logo-l" src="img/palety_logo_white.svg" alt="Palety Vít"><img class="logo-d" src="img/palety_logo_black.svg" alt="Palety Vít"></a>
+    <nav>
+      <a class="t" href="firma.html">Jsme firma</a>
+      <a class="btn btn-call" href="tel:+420777501656" aria-label="Zavolat Ondřejovi, 777 501 656"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path fill="currentColor" d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25c1.1.37 2.3.57 3.6.57a1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.3.2 2.5.57 3.6a1 1 0 0 1-.25 1z"/></svg><span>Ondřej 777 501 656</span></a>
+      <a class="btn btn-signal" href="#soukromnik">Spočítat částku <span class="arr">→</span></a>
+    </nav>
+  </div>
+</header>
+
+<main>
+<section class="pad" style="padding-bottom:70px">
+  <div class="wrap">
+    <div class="firm-top rv" style="margin-bottom:0">
+      <div><a class="back" href="index.html">← Zpět na rozcestník</a><div class="eyebrow">Mám pár palet</div><h2 class="d calc-h" style="margin:0">Z palet za garáží hotovost</h2></div>
+      <div><p class="lead">Naložíte, přivezete, my je před vámi přebereme a peníze dostanete na ruku. Podívejte se, jak to chodí, a pak si spočítejte, kolik dostanete za ty svoje.</p>
+        <div style="margin-top:26px"><a class="btn btn-signal" href="#pribeh">Jak to probíhá <span class="arr">↓</span></a> <a class="skip" href="#soukromnik" style="white-space:nowrap">Rovnou spočítat ↓</a></div></div>
+    </div>
+  </div>
+</section>
+
+<section class="scrub story home" id="pribeh">
+  <div class="stick">
+    <canvas id="cvstory"></canvas>
+    <div class="sfade" id="sfade"></div>
+    <div class="scue" id="scue" aria-hidden="true"><span class="ms"><i></i></span><b><span class="d1">Scrollujte dolů</span><span class="d2">Táhněte prstem nahoru</span></b><small>příběh se odvíjí s vámi · nebo klikněte na krok nahoře</small></div>
+    <div class="stepbar five"><button type="button" class="sb"><span class="n">01</span><b>Za garáží</b><em>leží a čekají</em><i><u></u></i></button><button type="button" class="sb"><span class="n">02</span><b>Naložíte</b><em>kdy se vám to hodí</em><i><u></u></i></button><button type="button" class="sb"><span class="n">03</span><b>Přijedete</b><em>Po–Pá 7–15</em><i><u></u></i></button><button type="button" class="sb"><span class="n">04</span><b>Přebereme</b><em>před vámi</em><i><u></u></i></button><button type="button" class="sb"><span class="n">05</span><b>Peníze na ruku</b><em>hned</em><i><u></u></i></button></div>
+    <div class="hud" id="hud"><span id="hudk">Leží vám za garáží</span><b id="hudv">0</b><small id="huds"></small></div>
+    <div class="chapters">
+      <div class="chap"><div class="top"><span class="n">01</span><span class="when">leží a čekají</span></div><h3 class="d">Tohle vám leží na zahradě.</h3><p>Palety po stavbě, po dovozu zboží, po kamarádovi. Zabírají místo a čekají na zimu. Přitom mají cenu.</p><ul><li>Každá paleta jsou peníze</li><li>Bereme i poškozené</li></ul></div>
+      <div class="chap"><div class="top"><span class="n">02</span><span class="when">kdy se vám to hodí</span></div><h3 class="d">Naložíte, co máte.</h3><p>Deset palet, nebo jedna. Bereme jakékoli množství a neohlašujete se.</p><ul><li>Jakékoli množství</li><li>Bez objednání</li></ul></div>
+      <div class="chap"><div class="top"><span class="n">03</span><span class="when">Po–Pá 7–15</span></div><h3 class="d">Složíme to za vás.</h3><p>Lomnička u Tišnova. Zajedete bránou a náš vozíčkář palety složí. Vy jen vystoupíte a díváte se.</p><ul><li>Lomnička 187, Tišnov</li><li>Pondělí až pátek 7:00–15:00</li></ul></div>
+      <div class="chap"><div class="top"><span class="n">04</span><span class="when">před vámi</span></div><h3 class="d">Spočítáme je před vámi.</h3><p>Vidíte, co je co. Žádné dohady a žádné čekání na převod.</p><ul class="grp"><li><span>Světlé</span><b id="g0">0</b></li><li><span>Tmavé</span><b id="g1">0</b></li><li><span>K opravě</span><b id="g2">0</b></li><li><span>Ostatní</span><b id="g3">0</b></li></ul></div>
+      <div class="chap c5"><div class="top"><span class="n">05</span><span class="when">hned</span></div><h3 class="d">A jedete domů s penězi.</h3><p>Hotově, hned na místě. Vozík prázdný, peněženka plná.</p><div class="cta"><a class="btn btn-signal" href="#soukromnik">Spočítat moje palety <span class="arr">→</span></a><a class="btn btn-wa" href="https://wa.me/420777501656" target="_blank" rel="noopener">WhatsApp</a><a class="btn btn-callw" href="tel:+420777501656"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path fill="currentColor" d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25c1.1.37 2.3.57 3.6.57a1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.3.2 2.5.57 3.6a1 1 0 0 1-.25 1z"/></svg>Zavolat</a></div></div>
+    </div>
+  </div>
+</section>
+
+<section class="pad" id="soukromnik" >
+  <div class="wrap">
+    <div class="rv">
+      <div class="eyebrow">Teď vaše palety</div>
+      <h2 class="d calc-h">Kolik za ně dostanete</h2>
+      <p class="lead">Najděte svoji paletu a naklikejte kusy. Částku vidíte hned. Pak je stačí přivézt, bereme jakékoli množství, klidně jednu.</p>
+    </div>
+    <div class="calc">
+      <div id="groups"></div>
+      <aside class="sum rv" id="sum">
+        <div class="k">Za vaše palety</div>
+        <div class="tot" id="tot">0 Kč</div>
+        <div class="cnt" id="cnt">Zatím nic nenaklikáno</div>
+        <ul id="lines"></ul>
+        <p class="empty">Přidejte kusy tlačítkem + u palet, které máte.</p>
+        <div class="wa">
+          <div class="qrrow">
+            <div class="qr" id="qr"></div>
+            <p><b>Pošlete nám výpočet</b>Namiřte na kód foťák v mobilu. Otevře se WhatsApp se zprávou, kterou jen odešlete. Můžete přidat fotku.</p>
+          </div>
+
+        </div>
+        <div class="quick"><a class="btn btn-wa" id="walink" target="_blank" rel="noopener" href="https://wa.me/420777501656">Napsat na WhatsApp</a><a class="btn btn-callw" href="tel:+420777501656"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path fill="currentColor" d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25c1.1.37 2.3.57 3.6.57a1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.3.2 2.5.57 3.6a1 1 0 0 1-.25 1z"/></svg>Zavolat Ondřejovi</a></div>
+        <ul class="facts">
+          <li><a href="https://www.google.com/maps/search/?api=1&query=Palety+V%C3%ADt+Lomni%C4%8Dka+187" target="_blank" rel="noopener">Lomnička 187, Tišnov</a></li>
+          <li>Pondělí až pátek 7:00 až 15:00, bez ohlášení</li>
+          <li>Palety roztřídíme a vyplatíme hotově</li>
+          <li>Výpočet platí k 1. 12. 2026</li>
+          <li>Ondřej Vít, <a href="tel:+420777501656">777 501 656</a></li>
+        </ul>
+        <p class="fine"><a href="#pribeh" style="color:#E1D6C4;font-weight:600">↑ Podívat se znovu, jak to probíhá</a></p>
+        <p class="fine">Co kalkulačka spočítá, to platí. Výsledná částka vychází z třídění u nás na místě. Nejste si jistí, jakou paletu máte? Pošlete fotku na WhatsApp.</p>
+      </aside>
+    </div>
+  </div>
+</section>
+
+
+<section class="pad">
+  <div class="wrap faq">
+    <div class="rv"><div class="eyebrow">Otázky</div><h2 class="d sec-h">Na co se ptáte</h2></div>
+    <div class="rv">
+      <details><summary>Kolik za palety dostanu?</summary><p>Naklikejte v kalkulačce, jaké palety máte a kolik. Částku vidíte hned. Co kalkulačka spočítá, to platí, rozhoduje jen třídění na místě.</p></details>
+      <details><summary>Nevím, jakou paletu mám.</summary><p>Vyfoťte ji a pošlete nám fotku na WhatsApp. Napíšeme vám, co to je a kolik za ni dostanete.</p></details>
+      <details><summary>Je to jen pár kusů.</summary><p>Vykupujeme jakékoli množství, i jednu paletu. Přivezte je do Lomničky v pondělí až pátek mezi 7:00 a 15:00, ohlašovat se nemusíte.</p></details>
+      <details><summary>Přijedete si pro palety ke mně domů?</summary><p>Většinou ne, kamionem jezdíme pro větší množství k firmám. Máte toho ale opravdu hodně? Napište nám, domluvíme se.</p></details>
+      <details><summary>Kdy dostanu peníze?</summary><p>Hotově, hned jak palety u nás roztřídíme.</p></details>
+      <details><summary>Co nevykupujete?</summary><p>Shnilé palety a nic z plastu.</p></details>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="d big">Co řekneme,<br><span>platí.</span></div>
+    <div class="row"><img src="img/palety_logo_white.svg" alt="Palety Vít"><span>Palety Vít s.r.o. · Lomnička 187, 666 01 Tišnov · IČ 17811422<br><small style="opacity:.6">Textury 3D palety podle foto: Oliver Eltinger, Wikimedia Commons, CC BY-SA 4.0</small><br><small style="opacity:.6">3D modely: Forklift (tasraven), MAN TGX 2010 V8 (DevPoly3D), 2000 Skoda Octavia (tonielpro520), Trailer Kzap 8140 (Denis Petrushin), Nathan Animated 003 (Renderpeople), Construction Worker in Orange Safety Vest (restore50), simple one family house by Kris Szozda (model3dpl), Industrial Warehouse (VertexForge), Sketchfab, CC BY 4.0. Bankovka: United States one dollar bill, Wikimedia Commons, public domain. Obloha a povrchy: Poly Haven, CC0.</small></span><a href="tel:+420777501656">+420 777 501 656</a></div>
+  </div>
+</footer>
+
+<div class="cbar" id="cbar"><div><b id="cbtot">0 Kč</b><small id="cbcnt"></small></div><span class="cbb"><a class="btn btn-callw ic" href="tel:+420777501656" aria-label="Zavolat Ondřejovi"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path fill="currentColor" d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25c1.1.37 2.3.57 3.6.57a1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.3.2 2.5.57 3.6a1 1 0 0 1-.25 1z"/></svg></a><a class="btn btn-wa" id="cbwa" target="_blank" rel="noopener" href="https://wa.me/420777501656">WhatsApp</a></span></div>
+<div class="qbar" id="qbar"><a class="btn btn-callw" href="tel:+420777501656"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path fill="currentColor" d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25c1.1.37 2.3.57 3.6.57a1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.3.2 2.5.57 3.6a1 1 0 0 1-.25 1z"/></svg>Zavolat Ondřejovi</a><a class="btn btn-wa" target="_blank" rel="noopener" href="https://wa.me/420777501656">WhatsApp</a></div>
+<script src="js/qrcode.js"></script>
+<script src="js/calc.js?v=23"></script>
+<script type="module" src="js/home3d.js?v=18"></script>
+<script src="js/site.js?v=20"></script>
+</body>
+</html>
